@@ -33,3 +33,11 @@ Tested on Omarchy 4.6.1 at 3840 × 2160. The theme keeps your font and bar layou
 [Palette](colors.toml) · [Shell](shell.toml) · [Openings](backgrounds/intros) · [Loops](backgrounds/loops)
 
 *Unofficial fan project. The illustrations are AI-assisted and upscaled. The animations were rendered in 4K at 30 fps.*
+
+## License
+
+[MIT License](LICENSE) © 2026 Bernard Visagie.
+
+The license covers the entire Rhuidean theme, including the configuration files, documentation, wallpapers, opening and loop videos, desktop previews, and cover artwork.
+
+It applies to the rights the author can grant. No rights to *The Wheel of Time* or other third-party material are granted.
