@@ -1,0 +1,7 @@
+* text=auto
+*.toml text eol=lf
+*.theme text eol=lf
+*.md text eol=lf
+*.jpg binary
+*.png binary
+*.mp4 binary

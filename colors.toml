@@ -1,0 +1,41 @@
+# Rhuidean · Volume I
+mode = "dark"
+
+# Shadows in the columns, from the deepest recess to the face of the glass
+darker_background = "#070F12"
+dark_background = "#0A171B"
+background = "#0F2024"
+lighter_background = "#192F33"
+selection = "#274448"
+selection_foreground = "#FFF6E5"
+
+# Limestone and mist
+muted = "#96B4B1"
+dark_foreground = "#BBCAC1"
+foreground = "#F4E7D2"
+light_foreground = "#F9EFDD"
+bright_foreground = "#FFF6E5"
+
+# Apricot light on the paving, warm heartwood
+accent = "#FFB575"
+orange = "#FFB575"
+brown = "#DCA982"
+
+# Fired clay, trefoil, pollen, evening sky, desert rose, glass
+red = "#FF9085"
+green = "#ACD693"
+yellow = "#F2D27F"
+blue = "#91C2F3"
+magenta = "#E6ABD1"
+cyan = "#78DAD0"
+
+bright_red = "#FFB2A3"
+bright_green = "#C8ECAB"
+bright_yellow = "#FFE9AA"
+bright_blue = "#BDDEFF"
+bright_magenta = "#F7CBE6"
+bright_cyan = "#A4F5E4"
+
+# Narrow sunlit facet between sea glass and amber
+hyprland_active_border = "rgb(60BEB9) rgb(78DAD0) rgb(78DAD0) rgb(AADFC7) rgb(FFB575) rgb(FFF6E5) rgb(FFB575) rgb(FFB575) rgb(E69361) 76deg"
+hyprland_inactive_border = "rgb(456468)"
