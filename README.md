@@ -26,9 +26,9 @@ The theme opens on **The Plaza**. Run `omarchy theme bg next` to change the view
 
 ## On the desktop
 
-![Rhuidean on Omarchy with a Foot terminal over The Plaza](preview.png)
+![Neovim, btop and the Omarchy menu over The Plaza](preview.png)
 
-Tested on Omarchy 4.6.1 at 3840 × 2160. The theme keeps your font and bar layout. The terminal above shows a larger type sample for the screenshot.
+Tested on Omarchy 4.6.1 at 3840 × 2160. The theme keeps your font and bar layout. Neovim shows the shader that gives the glass columns their fleeting reflections. Both terminal windows use larger text for this screenshot.
 
 [Palette](colors.toml) · [Shell](shell.toml) · [Openings](backgrounds/intros) · [Loops](backgrounds/loops)
 
